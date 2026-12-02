@@ -1,8 +1,8 @@
 # AI Engineering Skills
 
-A collection of AI agent skills for real engineering work — not vibe coding.
+A collection of slash commands for coding agents such as Claude Code and Cursor: debugging, TDD, planning, issue triage and more.
 
-Developing real applications is hard. These skills are designed to be small, easy to adapt, and composable. They work with any model and are based on solid engineering fundamentals. Hack around with them. Make them your own.
+**Credit:** based on [mattpocock/skills](https://github.com/mattpocock/skills) by Matt Pocock (MIT, see [LICENSE](./LICENSE)). I reorganised and adapted them as single-file commands for my own setup.
 
 ## Install
 
